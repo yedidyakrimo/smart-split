@@ -1,0 +1,5 @@
+{
+  "name": "SmartPDF AI - Intelligent PDF Workflow",
+  "description": "A modern PDF tool suite featuring AI-driven smart splitting, automatic chapter detection, and semantic document analysis powered by Gemini.",
+  "requestFramePermissions": []
+}
